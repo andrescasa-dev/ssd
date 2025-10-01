@@ -1,0 +1,3 @@
+apis:
+  specs/api.json:
+    alias: restaurant-order-management-api
